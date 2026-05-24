@@ -1,0 +1,45 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Channel {
+  id             String       @id @default(cuid())
+  name           String
+  recipientEmail         String @default("") @map("recipient_email")
+  manuscriptAttachment Json    @default("{}") @map("manuscript_attachment")
+  submissionType       Json     @default("{}") @map("submission_type")
+  submissionDeadline   String?   @map("submission_deadline")
+  deletedAt            DateTime? @map("deleted_at")
+  inputSchema            Json   @map("input_schema")
+  outputSchema   Json         @map("output_schema")
+  createdAt      DateTime     @default(now()) @map("created_at")
+  updatedAt      DateTime     @updatedAt @map("updated_at")
+  submissions    Submission[]
+
+  @@index([name])
+  @@index([deletedAt])
+  @@map("channels")
+}
+
+model Submission {
+  id            String   @id @default(cuid())
+  channelId     String   @map("channel_id")
+  inputData     Json     @map("input_data")
+  outputSubject String   @map("output_subject")
+  outputBody    String   @map("output_body")
+  createdAt     DateTime @default(now()) @map("created_at")
+  channel       Channel  @relation(fields: [channelId], references: [id], onDelete: Cascade)
+
+  @@index([channelId, createdAt])
+  @@map("submissions")
+}

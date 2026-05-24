@@ -1,0 +1,491 @@
+{
+  "channels": [
+    {
+      "id": "default-zhihu",
+      "name": "知乎盐选",
+      "recipientEmail": "tg@zhihu.com",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-fanqie",
+      "name": "番茄短篇",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-jiuzhouduanju",
+      "name": "九州短剧",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-douban",
+      "name": "豆瓣",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-qimaoduanpian",
+      "name": "七猫短篇",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-jinjiang",
+      "name": "晋江文学城",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-qidian",
+      "name": "起点中文网",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "default-weixinread",
+      "name": "微信读书",
+      "recipientEmail": "",
+      "manuscriptAttachment": {
+        "enabled": true,
+        "required": true,
+        "label": "小说稿件",
+        "accept": ".doc,.docx,.pdf,.txt",
+        "maxSizeMB": 20
+      },
+      "inputSchema": [
+        {
+          "label": "书名",
+          "key": "书名",
+          "type": "text",
+          "placeholder": "请输入书名"
+        },
+        {
+          "label": "主角",
+          "key": "主角",
+          "type": "text",
+          "placeholder": "请输入主角名字"
+        },
+        {
+          "label": "字数",
+          "key": "字数",
+          "type": "text",
+          "placeholder": "请输入字数"
+        }
+      ],
+      "outputSchema": [
+        {
+          "key": "subject",
+          "label": "邮件标题",
+          "template": "《{{书名}}》 + {{字数}}字"
+        },
+        {
+          "key": "body",
+          "label": "邮件正文",
+          "template": "书名：{{书名}}\n主角：{{主角}}\n字数：{{字数}}字"
+        }
+      ],
+      "submissionType": {
+        "label": "征稿类型",
+        "mode": "ongoing",
+        "ongoingText": "长期征稿",
+        "deadline": null
+      },
+      "deletedAt": null
+    }
+  ],
+  "submissions": [
+    {
+      "id": "962b0390-da11-4033-a12d-68eeae81e3ab",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "qwe",
+        "主角": "qwrwe",
+        "字数": "12313",
+        "__attachment": {
+          "fileName": "Yunrong_cheng.txt",
+          "size": 4529,
+          "mimeType": "text/plain"
+        }
+      },
+      "outputSubject": "《qwe》 + 12313字",
+      "outputBody": "书名：qwe\n主角：qwrwe\n字数：12313字",
+      "createdAt": "2026-05-17T15:50:19.964Z"
+    },
+    {
+      "id": "ae8f087e-0ec6-4810-8e0e-57aa3a58407c",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "qwrqr",
+        "主角": "qrqr",
+        "字数": "132213"
+      },
+      "outputSubject": "《qwrqr》 + 132213字",
+      "outputBody": "书名：qwrqr\n主角：qrqr\n字数：132213字",
+      "createdAt": "2026-05-17T15:35:42.586Z"
+    },
+    {
+      "id": "921378af-7d2c-4fb6-a407-21911555a8fc",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "wer",
+        "主角": "wer",
+        "字数": "23423"
+      },
+      "outputSubject": "《wer》 + 23423字",
+      "outputBody": "书名：wer\n主角：wer\n字数：23423字",
+      "createdAt": "2026-05-17T15:25:48.973Z"
+    },
+    {
+      "id": "4605b709-df78-4c46-904a-feec10b20059",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "werw",
+        "主角": "wer",
+        "字数": "2222"
+      },
+      "outputSubject": "《werw》 + 2222字",
+      "outputBody": "书名：werw\n主角：wer\n字数：2222字",
+      "createdAt": "2026-05-17T15:15:35.132Z"
+    },
+    {
+      "id": "a46b47c5-5d92-4448-8705-1a088b8e97d4",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "qrewr",
+        "主角": "werwr",
+        "字数": "133"
+      },
+      "outputSubject": "《qrewr》 + 133字",
+      "outputBody": "书名：qrewr\n主角：werwr\n字数：133字",
+      "createdAt": "2026-05-17T15:12:50.852Z"
+    },
+    {
+      "id": "f3c64dbb-6b9c-474c-aa83-0b2baffdc02f",
+      "channelId": "default-zhihu",
+      "inputData": {
+        "书名": "qrewr",
+        "主角": "werwr",
+        "字数": "133"
+      },
+      "outputSubject": "《qrewr》 + 133字",
+      "outputBody": "书名：qrewr\n主角：werwr\n字数：133字",
+      "createdAt": "2026-05-17T15:07:56.764Z"
+    }
+  ]
+}
